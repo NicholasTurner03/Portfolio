@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Nick Turner</title>
+    <link rel="stylesheet" href="css/mainpage.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .error-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #fdf9fbce 0%, #f5f5f5 100%);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .error-code {
+            font-size: 15rem;
+            font-weight: 700;
+            color: #cd0000;
+            line-height: 1;
+            margin: 0;
+            text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.1);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .error-message {
+            font-size: 2.5rem;
+            color: #071013;
+            margin: 30px 0;
+            font-weight: 600;
+        }
+
+        .error-description {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            line-height: 1.6;
+        }
+
+        .error-actions {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .error-btn {
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-family: Montserrat, sans-serif;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .error-btn.primary {
+            background: linear-gradient(135deg, #cd0000 0%, #9e0000 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(205, 0, 0, 0.3);
+        }
+
+        .error-btn.primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(205, 0, 0, 0.4);
+        }
+
+        .error-btn.secondary {
+            background: #fff;
+            color: #071013;
+            border: 2px solid #071013;
+        }
+
+        .error-btn.secondary:hover {
+            background: #071013;
+            color: #fff;
+            transform: translateY(-3px);
+        }
+
+        .error-icon {
+            font-size: 5rem;
+            color: #cd0000;
+            margin-bottom: 20px;
+            opacity: 0.8;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @media (max-width: 768px) {
+            .error-code {
+                font-size: 10rem;
+            }
+
+            .error-message {
+                font-size: 2rem;
+            }
+
+            .error-description {
+                font-size: 1rem;
+            }
+
+            .error-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .error-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <i class="fas fa-exclamation-triangle error-icon"></i>
+        <h1 class="error-code">404</h1>
+        <h2 class="error-message">Oops! Page Not Found</h2>
+        <p class="error-description">
+            The page you're looking for doesn't exist or has been moved. 
+            Don't worry, let's get you back on track!
+        </p>
+        <div class="error-actions">
+            <a href="index.html" class="error-btn primary">
+                <i class="fas fa-home"></i>
+                Back to Home
+            </a>
+            <a href="pages/projects-list.html" class="error-btn secondary">
+                <i class="fas fa-folder-open"></i>
+                View Projects
+            </a>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
